@@ -67,7 +67,7 @@ jobs:
         shell: bash
         env:
           NODE_VERSION: '${{ matrix.node-version }}'
-        run: |
+        run: |  # zizmor: ignore[adhoc-packages] -- global npm
           set -eux
           case "$NODE_VERSION" in
             '26' )
