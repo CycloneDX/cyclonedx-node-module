@@ -15,6 +15,5 @@
   "optionalDependencies": {
     "@cyclonedx/cyclonedx-npm": "*",
     "@cyclonedx/yarn-plugin-cyclonedx": "*"
-  },
-  "packageManager": null
+  }
 }
