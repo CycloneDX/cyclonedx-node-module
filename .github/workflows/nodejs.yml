@@ -155,7 +155,7 @@ jobs:
           --inline-builds
       # proven: the package can be installed. that's enough for a meta-package
   test-pnpm-install:
-    name: PNPM install (node${{ matrix.node-version }}, ${{ matrix.os }})
+    name: PNPM install (pnpm@${{ matrix.pnpm-version }} node${{ matrix.node-version }}, ${{ matrix.os }})
     timeout-minutes: 5
     runs-on: ${{ matrix.os }}
     strategy:
@@ -223,5 +223,5 @@ jobs:
         run: >
           pnpm install
           --no-lockfile
-          --verbose
+          --loglevel=debug
       # proven: the package can be installed. that's enough for a meta-package
