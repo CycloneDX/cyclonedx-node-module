@@ -175,7 +175,7 @@ jobs:
         pnpm-install-args: [ "--repoerter=ndjson --loglevel=debug" ]
         include:
           - os: "ubuntu-latest"
-            node-version: "20"
+            node-version: "24"
             pnpm-version: "latest-11" # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
             pnpm-install-args: "--repoerter=ndjson --loglevel=debug"
           - os: "ubuntu-latest"
