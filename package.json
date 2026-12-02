@@ -16,5 +16,5 @@
     "@cyclonedx/cyclonedx-npm": "*",
     "@cyclonedx/yarn-plugin-cyclonedx": "*"
   },
-  "packageManager": "*"
+  "packageManager": null
 }
