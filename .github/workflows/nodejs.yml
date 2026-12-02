@@ -181,7 +181,7 @@ jobs:
           - os: "ubuntu-latest"
             node-version: "20"
             pnpm-version: "latest-10" # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
-            pnpm-install-args: "--repoerter=ndjson --loglevel=debug"
+            pnpm-install-args: "--reporter=ndjson --loglevel=debug"
           - os: "ubuntu-latest"
             node-version: "18"
             pnpm-version: "latest-9"  # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
