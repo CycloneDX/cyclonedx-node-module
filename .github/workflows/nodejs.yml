@@ -172,12 +172,12 @@ jobs:
           - "24"      # Active LTS
           - "22"
         pnpm-version: [ "latest" ]
-        pnpm-install-args: [ "--repoerter=ndjson --loglevel=debug" ]
+        pnpm-install-args: [ "--reporter=ndjson --loglevel=debug" ]
         include:
           - os: "ubuntu-latest"
             node-version: "24"
             pnpm-version: "latest-11" # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
-            pnpm-install-args: "--repoerter=ndjson --loglevel=debug"
+            pnpm-install-args: "--reporter=ndjson --loglevel=debug"
           - os: "ubuntu-latest"
             node-version: "20"
             pnpm-version: "latest-10" # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
