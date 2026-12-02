@@ -172,6 +172,7 @@ jobs:
           - "24"      # Active LTS
           - "22"
         pnpm-version: [ "latest" ]
+        pnpm-install-args: [ "--loglevel=debug" ]
         include:
           - os: "ubuntu-latest"
             node-version: "20"
@@ -179,12 +180,15 @@ jobs:
           - os: "ubuntu-latest"
             node-version: "18"
             pnpm-version: "latest-9"  # see https://github.com/pnpm/pnpm/issues/11546#issuecomment-4407057536
+            pnpm-install-args: "--verbose"
           - os: "ubuntu-latest"
             node-version: "16"
             pnpm-version: "latest-8"  # see https://www.npmjs.com/package/pnpm/?activeTab=versions
+            pnpm-install-args: "--verbose"
           - os: "ubuntu-latest"
             node-version: "14"
             pnpm-version: "latest-7"  # see https://www.npmjs.com/package/pnpm/?activeTab=versions
+            pnpm-install-args: "--verbose"
     steps:
       - name: Checkout
         # see https://github.com/actions/checkout
@@ -223,5 +227,5 @@ jobs:
         run: >
           pnpm install
           --no-lockfile
-          --loglevel=debug
+          ${{ matrix.pnpm-install-args }}
       # proven: the package can be installed. that's enough for a meta-package
